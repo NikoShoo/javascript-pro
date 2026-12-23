@@ -1,0 +1,23 @@
+{
+  "name": "javascript-pro",
+  "version": "1.0.0",
+  "description": "Мой путь изучения JavaScript по курсу \"Твой JavaScript PRO\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NikoShoo/javascript-pro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NikoShoo/javascript-pro/issues"
+  },
+  "homepage": "https://github.com/NikoShoo/javascript-pro#readme",
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}
