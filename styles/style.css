@@ -1,0 +1,7 @@
+body {
+  background-color: #7a6d6d; /* Тёмно-серый фон, как в VS Code */
+  color: #e0e0e0;            /* Мягкий светлый текст */
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
